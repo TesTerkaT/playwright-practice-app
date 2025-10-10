@@ -2,7 +2,6 @@
 //→ Start pw-practice app → package.json → "start": "ng serve"
 
 import {expect, test} from "@playwright/test";
-import {delay} from "rxjs/operators";
 
 test.beforeEach(async ({page}) => {
   await page.goto('http://localhost:4200')
