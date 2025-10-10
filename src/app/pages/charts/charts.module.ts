@@ -1,5 +1,7 @@
 import { NgModule } from '@angular/core';
+import { RouterModule } from '@angular/router';
 import { NgxEchartsModule } from 'ngx-echarts';
+import * as echarts from 'echarts';
 import { NgxChartsModule } from '@swimlane/ngx-charts';
 import { ChartModule } from 'angular2-chartjs';
 import { NbCardModule } from '@nebular/theme';
@@ -28,6 +30,7 @@ const components = [
 @NgModule({
   imports: [
     ThemeModule,
+    RouterModule,
     ChartsRoutingModule,
     NgxEchartsModule,
     NgxChartsModule,

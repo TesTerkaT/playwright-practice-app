@@ -1,5 +1,2 @@
-### Ngx-Admin Angular 14 application from akveo.com
-
-This is modified and more lightweight version of original application to practice UI Automation with Playwright.
-
-The original repo is here: https://github.com/akveo/ngx-admin
+My personal project to practice Playwright which I can use as a template or reference for future use of best practices.
+This project is based on the course: "Playwright: Web Automation Testing From Zero to Hero".

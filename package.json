@@ -7,6 +7,7 @@
     "url": "git+https://github.com/bondar-artem/pw-practice-app.git"
   },
   "scripts": {
+    "test:ui": "npx playwright test --ui",
     "ng": "ng",
     "start": "ng serve"
   },
@@ -59,6 +60,7 @@
     "@angular/language-service": "14.2.12",
     "@compodoc/compodoc": "^1.1.19",
     "@fortawesome/fontawesome-free": "^5.2.0",
+    "@playwright/test": "^1.54.2",
     "@types/leaflet": "1.2.3",
     "@types/node": "^12.12.70",
     "codelyzer": "^0.0.28",
