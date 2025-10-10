@@ -32,10 +32,10 @@ export default defineConfig({
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    //headless: false, // run with visible browser
-    //launchOptions: {
-      //slowMo: 500, // optional: slows down actions so you can see them
-    //},
+    headless: false, // runs with visible browser
+    launchOptions: {
+      slowMo: 1000, // = optional: slows down actions so you can see them
+    },
     /* Base URL to use in actions like `await page.goto('/')`. */
     // baseURL: 'http://localhost:3000',
 
